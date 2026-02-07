@@ -1,4 +1,4 @@
-# plotly_qsphere
+# plotly-qsphere
 
 **Visualize quantum statevectors using an interactive Q-sphere built with Plotly.**
 
@@ -21,7 +21,7 @@ Inspired by IBM Qiskit's Q-sphere, this implementation provides beautiful, publi
 Clone the repository and install locally:
 
 ```bash
-git clone https://github.com/crystaldot/plotly_qsphere.git
+git clone https://github.com/crystaldot/plotly-qsphere.git
 cd plotly_qsphere
 pip install .
 ```
