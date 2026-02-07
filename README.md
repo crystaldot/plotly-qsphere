@@ -22,7 +22,7 @@ Clone the repository and install locally:
 
 ```bash
 git clone https://github.com/crystaldot/plotly-qsphere.git
-cd plotly_qsphere
+cd plotly-qsphere
 pip install .
 ```
 
