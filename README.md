@@ -1,4 +1,4 @@
-# plotly-qsphere
+# plotly_qsphere
 
 **Visualize quantum statevectors using an interactive Q-sphere built with Plotly.**
 
@@ -40,6 +40,8 @@ statevector = np.array([1/np.sqrt(2), 0, 0, 1/np.sqrt(2)], dtype=complex)
 fig = plot_qsphere(statevector)
 fig.show()
 ```
+Check out other [example usage](https://github.com/crystaldot/plotly-qsphere/tree/main/examples).
+
 ---
 
 # 🔧 API References
