@@ -1,5 +1,5 @@
 # Python
-__pycache__/
+**/__pycache__/
 *.py[cod]
 *.pyo
 
@@ -19,3 +19,7 @@ dist/
 
 # OS
 .DS_Store
+
+# Jupyter Notebook checkpoints
+**/.ipynb_checkpoints/
+
