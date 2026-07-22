@@ -1,6 +1,6 @@
 # plotly_qsphere
 
-**Visualize quantum statevectors using an interactive Q-sphere built with Plotly.**
+**Visualize quantum statevectors using interactive Q-sphere (built with Plotly).**
 
 Inspired by IBM Qiskit's Q-sphere, this implementation provides beautiful, publication-quality interactive quantum state visualizations powered by Plotly.
 
